@@ -53,7 +53,7 @@ export function Navbar({ onContactClick }: NavbarProps) {
       <header
         className={`fixed inset-x-0 top-0 z-40 transition-all duration-300 ${
           scrolled
-            ? 'border-b border-[#F5F2EC]/10 bg-[#111316]/88 py-3.5 backdrop-blur-md'
+            ? 'border-b border-[#F5F2EC]/12 bg-[#111316]/95 py-3.5 shadow-[0_8px_30px_-18px_rgba(0,0,0,0.65)] backdrop-blur-md'
             : 'bg-transparent py-5'
         }`}
       >
